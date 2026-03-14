@@ -1,0 +1,24 @@
+# Vivado junk
+*.jou
+*.log
+*.str
+*.cache
+*.hw
+*.ip_user_files
+*.sim
+*.runs
+*.gen
+*.xpr
+*.srcs
+*.tmp
+*.backup
+*.wdb
+*.pb
+*.ltx
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
